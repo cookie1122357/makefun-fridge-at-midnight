@@ -1,14 +1,16 @@
-"""One Line: The Fridge at Midnight entry (v1 draft).
+"""One Line: The Fridge at Midnight entry.
 
-Draft candidate: leftovers labelled for lunch as a trap set by past self.
-Kept for revision; v2 will pick the sharper twist.
+Final (v2): swapped the lunch-trap draft for the milk-note twist — the
+expiry-date pun lands faster, stays in the exact midnight scene, and
+avoids the stock sad-light / snack-raid / diet-vow moves. 104 of 280
+characters, one sentence.
 """
 
 import os
 
 TEXT = (
-    "At midnight, I opened the fridge and found the leftovers labeled "
-    "\"for lunch\"; my past self has started setting traps."
+    "At midnight, I opened the fridge and found a note on the milk: "
+    "\"You're not the only one past your date.\""
 )
 
 LIMIT = 280
